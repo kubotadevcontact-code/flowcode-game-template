@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canvas Game</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Canvas Game</h1>
+      <div class="score-board">
+        <span>スコア: <span id="score">0</span></span>
+      </div>
+      <canvas id="gameCanvas" width="480" height="320"></canvas>
+      <div class="controls">
+        <button id="startBtn">ゲーム開始</button>
+        <p class="hint">← → キーまたはボタンで移動</p>
+      </div>
+      <div class="mobile-controls">
+        <button id="leftBtn">←</button>
+        <button id="rightBtn">→</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
